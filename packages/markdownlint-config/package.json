@@ -31,11 +31,11 @@
   "files": [
     "dist"
   ],
-  "packageManager": "pnpm@12.16.1",
+  "packageManager": "pnpm@12.25.1",
   "dependencies": {},
   "devDependencies": {
-    "markdownlint": "^0.42.0",
-    "markdownlint-cli2": "^0.24.0",
+    "markdownlint": "^0.42.2",
+    "markdownlint-cli2": "^0.24.2",
     "markdownlint-rule-search-replace": "^1.2.0"
   }
 }
